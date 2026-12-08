@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="flow.3.sum"/>
+        <attribute name="authors" value="zf1crt"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-08 11:20:46 AM"/>
+        <attribute name="created" value="emYxY3J0O0FNVEQyMDQtMTk7MjAyNi0xMi0wODsxMDo1MDozNiBBTTsyNDYy"/>
+        <attribute name="edited" value="emYxY3J0O0FNVEQyMDQtMTk7MjAyNi0xMi0wODsxMToyMDo0NiBBTTsxOzI1Njk="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, sum" type="Integer" array="False" size=""/>
+            <output expression="&quot;Please enter first number&quot;" newline="True"/>
+            <input variable="a"/>
+            <output expression="&quot;Please enter second number&quot;" newline="True"/>
+            <input variable="b"/>
+            <assign variable="sum" expression="( a + b )"/>
+            <output expression="&quot;The sum is: &quot; &amp; sum" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
